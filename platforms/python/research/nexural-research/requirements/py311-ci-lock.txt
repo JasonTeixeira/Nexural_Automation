@@ -82,7 +82,7 @@ librt==0.13.0
     # via mypy
 markdown-it-py==4.2.0
     # via rich
-mcp==1.28.1
+mcp==1.30.0
     # via nexural-research (pyproject.toml)
 mdurl==0.1.2
     # via markdown-it-py
