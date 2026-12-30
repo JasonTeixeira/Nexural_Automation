@@ -123,7 +123,7 @@ pluggy==1.6.0
     # via
     #   pytest
     #   pytest-cov
-pyarrow==25.0.0
+pyarrow==26.0.1
     # via nexural-research (pyproject.toml)
 pycparser==3.0
     # via cffi
